@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #403e3f;
+}
+
+.music-player {
+  width: 330px;
+  max-height: 100vh;
+  overflow-y: auto;
+  background-color: #ff2986;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 10px 20px;
+}
+
+.music-player-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.circle {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  color: #ff2986;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 100;
+  cursor: pointer;
+}
+
+.music-player-main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.music-img {
+  width: 230px;
+  height: 200px;
+  border-radius: 50%;
+  border: 0.5rem solid white;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.music-player-main h1 {
+  font-family: monospace;
+  font-size: 1rem;
+  margin: 5px;
+  text-align: center;
+}
+
+.music-player-main p {
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.74);
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.music-range {
+  width: 90%;
+  height: 8px;
+  border-radius: 10px;
+  background-color: #e0e0e0;
+  margin: 10px 0;
+  appearance: none;
+  outline: none;
+}
+
+.music-range::-webkit-slider-thumb {
+  width: 16px;
+  height: 16px;
+  background: #007bff;
+  border-radius: 50%;
+  appearance: none;
+  cursor: pointer;
+}
+
+.music-time {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: white;
+  font-family: monospace;
+  margin-bottom: 10px;
+}
+
+.music-player-footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.volume-control {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.volume-control button {
+  background-color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  padding: 5px 10px;
+  cursor: pointer;
+  color: #ff2986;
+}
+
+.volume-control input[type="range"] {
+  flex: 1;
+  height: 6px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  appearance: none;
+}
+
+.volume-control input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  background-color: #ff2986;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.mode-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.mode-buttons button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: white;
+  border: none;
+  color: #ff2986;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.mode-buttons button.active {
+  background-color: #ccc;
+}
+
+#playlist {
+  list-style: none;
+  width: 90%;
+  padding: 0;
+  margin-top: 10px;
+  font-family: monospace;
+  font-size: 0.95rem;
+  color: white;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+#playlist li {
+  padding: 5px 10px;
+  background: #ff299068;
+  margin-bottom: 4px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#playlist li.active {
+  background: white;
+  color: #ff2986;
+  font-weight: bold;
+}
+
+body.dark {
+  background-color: #1e1e1e;
+}
+
+body.dark .music-player {
+  background-color: #222;
+}
+
+body.dark .circle {
+  background-color: #333;
+  color: white;
+}
+
+body.dark .music-player-main h1,
+body.dark .music-player-main p,
+body.dark .music-time {
+  color: #eee;
+}
+
+body.dark .volume-control button {
+  background-color: #333;
+  color: white;
+}
+
+body.dark .mode-buttons button {
+  background-color: #333;
+  color: white;
+}
+
+body.dark .mode-buttons button.active {
+  background-color: #999;
+}
+
+body.dark #playlist li {
+  background: #444;
+  color: white;
+}
+
+body.dark #playlist li.active {
+  background: white;
+  color: #ff2986;
+}
